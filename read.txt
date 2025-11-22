@@ -1,0 +1,76 @@
+## Foundry
+
+**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+
+Foundry consists of:
+
+- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
+- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
+- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
+- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+
+## Documentation
+
+https://book.getfoundry.sh/
+
+## Usage
+
+### Build
+
+```shell
+$ forge build
+```
+
+### Test
+
+```shell
+$ forge test
+```
+
+### Format
+
+```shell
+$ forge fmt
+```
+
+### Gas Snapshots
+
+```shell
+$ forge snapshot
+```
+
+### Anvil
+
+```shell
+$ anvil
+```
+
+### Deploy
+
+```shell
+$ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
+```
+
+### Cast
+
+```shell
+$ cast <subcommand>
+```
+
+### Help
+
+```shell
+$ forge --help
+$ anvil --help
+$ cast --help
+```
+
+
+- un banco que se inicializara con 0 usdc 
+- cualquier persona puede depositar criptos compatibles con uniswap v4 
+- los criptos de las personas seran transformados inmediatamente a usdc 
+- el banco reflejara constantemente cuando dinero tiene acumulado y que addres le pertenece 
+- las personas pueden retirar su propio dinero del banco a sus addres en cualquier momento 
+- el dinero que retiran las personas solo puede ser entregado en usdc 
+- el banco tiene personal de servicio el cuales estan definidos por los roles 
+- el banco aparte de verificar los precios en uniswap tambien lo verifica en oracle para darle máxima garantia al cliente 
